@@ -1,7 +1,4 @@
-<p align="center">
-  <img src=alt="Profile Banner" width="50%" height="50%" />
-</p>
-<h1 align="center">Hi, I'm Mamikie most def prefer Ronnie 👋</h1>
+<h1 align="center">Hi, I'm Mamikie 👋</h1>
 <p align="center">
   <b>Junior Front-End Developer | Full-Stack Enthusiast | ALX Africa Learner | Car & Speed Lover 🏎️</b>
 </p>
