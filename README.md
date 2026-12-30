@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Mamikie 👋</h1>
 <p align="center">
-  <b>Junior Front-End Developer | Full-Stack Enthusiast | ALX Africa Learner | Car & Speed Lover 🏎️</b>
+  <b>Junior Front-End Developer | Full-Stack Enthusiast | ALX Africa Learner </b>
 </p>
 
 <p align="center">
